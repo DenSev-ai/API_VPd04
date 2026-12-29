@@ -3,3 +3,4 @@ venv/
 __pycache__/
 *.pyc
 .vkbottle/
+docs/vk_live_run.txt

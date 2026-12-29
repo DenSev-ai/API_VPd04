@@ -8,7 +8,7 @@ def normalize_search(text: str) -> str:
 
 
 def ingredient_slug(text: str) -> str:
-    """Приводит ингредиент к виду TheMealDB, заменяя пробелы подчёркиванием."""
+    """Приводит ингредиент к виду TheMealDB через подчёркивания вместо пробелов."""
     return "_".join((text or "").strip().lower().split())
 
 
