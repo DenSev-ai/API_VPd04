@@ -1,0 +1,119 @@
+=== Офлайн-прогон диалога: роутер vkbottle, транспорт ВКонтакте подменён ===
+Данные блюд живые, из TheMealDB. Кнопки берутся из клавиатуры бота.
+
+Пользователь: пишет «начать»
+Бот: Привет! Это кулинарный бот сообщества.
+     Случайное блюдо, поиск по названию, рецепты по ингредиенту и категории открываются кнопками ниже.
+
+Пользователь: нажимает «🎲 Случайное блюдо»
+Бот: 🍲 Kulaç Soda Bread
+     🏷 Side
+     🧺 Ингредиенты:
+       • Flour — 450g
+       • Greek Yogurt — 500g
+       • Salt — 1/2 tsp
+       • Baking Powder — 1 tsp
+       • Olive Oil — Splash
+     👩🍳 Приготовление:
+     1
+     Prepare
+     On a large baking tray or a clean work surface, mix together the dry ingredients - flour, baking soda and salt.
+     2
+     Make a well in the middle and add the yogurt. Using your hands slowly combined the ingredients together to start to form a dough.
+     3
+     Kneed the dough on a floured surface, adding extra flour if you find the texture too sticky. The dough is ready when it is of a pizza dough texture and still very slightly sticky, this should only take a few minutes.
+     4
+     On a baking tray add a little oil and put the dough on top. Shape and flatten the dough into a circle shape ensuring the height of the dough is about 5cm.
+     5
+     Cover the dough with a little bit of olive oil, ensure it is fully covered.
+     6
+     You can bake the Kulaç as it is or you can create patterns which also helps with even cooking. The most common patterns are using the back of a fork to slightly press down to create line dents all over or spiking the dough with the fork.
+     7
+     Baking
+     Place on the bottom shelf of a pre heated oven. Bake for 40 minutes or until the dough is golden and firm to touch.
+     8
+     Cooling
+     Once removed from the oven, stand upright or place on a cooling rack to allow the Kulaç to cool.
+     9
+     Serving
+     Cut the Kulaç the way you would a cake into 8 slices. If you are serving warm you may want to snap and pull apart the bread with your hands instead.
+     🎬 Видео: https://www.youtube.com/watch?v=h05_zOhGedo
+     🔗 Источник: https://www.myalbanianfood.com/recipe/albanian-kulac-albanian-soda-bread/
+
+Пользователь: нажимает «🔎 Поиск по названию»
+Бот: Название блюда сообщением, например Arrabiata.
+
+Пользователь: пишет «arrabiata»
+Бот: 🍲 Spicy Arrabiata Penne
+     🏷 Vegetarian, Italian
+     🧺 Ингредиенты:
+       • penne rigate — 1 pound
+       • olive oil — 1/4 cup
+       • garlic — 3 cloves
+       • chopped tomatoes — 1 tin
+       • red chilli flakes — 1/2 teaspoon
+       • italian seasoning — 1/2 teaspoon
+       • basil — 6 leaves
+       • Parmigiano-Reggiano — sprinkling
+     👩🍳 Приготовление:
+     Bring a large pot of water to a boil. Add kosher salt to the boiling water, then add the pasta. Cook according to the package instructions, about 9 minutes.
+     In a large skillet over medium-high heat, add the olive oil and heat until the oil starts to shimmer. Add the garlic and cook, stirring, until fragrant, 1 to 2 minutes. Add the chopped tomatoes, red chile flakes, Italian seasoning and salt and pepper to taste. Bring to a boil and cook for 5 minutes. Remove from the heat and add the chopped basil.
+     Drain the pasta and add it to the sauce. Garnish with Parmigiano-Reggiano flakes and more basil and serve warm.
+     🎬 Видео: https://www.youtube.com/watch?v=1IszT_guI08
+
+Пользователь: нажимает «🍽 По ингредиенту»
+Бот: Ингредиент сообщением, например chicken или chicken_breast.
+
+Пользователь: пишет «chicken»
+Бот: Блюда по ингредиенту: найдено 21.
+     1. Brown Stew Chicken (Jamaican)
+     2. Chicken & chorizo rice pot (Spanish)
+     3. Chicken & mushroom Hotpot (British)
+     4. Chicken Alfredo Primavera (Italian)
+     5. Chicken Basquaise (France)
+     6. Chicken Congee (Chinese)
+     7. Chicken Handi (India)
+     8. Chicken Karaage (Japanese)
+     9. Chicken Mandi (India)
+     10. Chicken Parmentier (France)
+     11. Chicken with saffron, raisins & pine nuts (Spanish)
+     12. kabse (Saudi Arabian)
+     …и ещё 9. Уточните запрос.
+
+Пользователь: нажимает «📂 Категории»
+Бот: 📂 Категории TheMealDB: Beef, Chicken, Dessert, Lamb, Miscellaneous, Pasta, Pork, Seafood, Side, Starter, Vegan, Vegetarian, Breakfast, Goat
+     Категория сообщением, например Seafood. Список категорий в сообщении ниже.
+
+Пользователь: пишет «Seafood»
+Бот: Блюда категории: найдено 84.
+     1. Acaraje black-eyed pea fritters with shrimp filling
+     2. Amok Trey – Cambodian Fish Curry
+     3. Arroz con gambas y calamar (Spanish)
+     4. Bahia-style Moqueca prawn stew
+     5. Baked salmon with fennel & tomatoes (British)
+     6. Balchi di Pisca
+     7. Bang bang prawn salad (Vietnamese)
+     8. Bangladeshi fish curry with daikon
+     9. Barramundi with Moroccan spices (Australian)
+     10. Cajun spiced fish tacos (Mexican)
+     11. Camaro Grelhado Com Molho Cru (Grilled Prawns with Green Onion Sauce)
+     12. Cayman-Style Lobster
+     …и ещё 72. Уточните запрос.
+
+Пользователь: нажимает «ℹ️ Помощь»
+Бот: ℹ️ Помощь
+     🎲 Случайное блюдо — рецепт одного блюда с фото.
+     🔎 Поиск по названию — название блюда сообщением.
+     🍽 По ингредиенту — ингредиент сообщением, например chicken.
+     📂 Категории — категория сообщением, например Seafood.
+     Текстом работают команды начать, меню, помощь.
+
+Пользователь: пишет «абракадабра»
+Бот: Команда не распознана. Функции открываются кнопками ниже.
+     ℹ️ Помощь
+     🎲 Случайное блюдо — рецепт одного блюда с фото.
+     🔎 Поиск по названию — название блюда сообщением.
+     🍽 По ингредиенту — ингредиент сообщением, например chicken.
+     📂 Категории — категория сообщением, например Seafood.
+     Текстом работают команды начать, меню, помощь.
+
