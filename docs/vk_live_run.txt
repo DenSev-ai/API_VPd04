@@ -1,0 +1,11 @@
+2026-12-29 22:10:02,040 INFO vk_mealdb_bot: Запуск бота. LongPoll, лимит простоя 900 с, лимит сообщений 10
+2026-12-29 22:10:02,041 INFO vkbottle: Loop will be run forever
+2026-12-29 22:10:02,045 INFO vkbottle: Starting BotPolling for <API token_generator=<<class 'vkbottle.api.token_generator.single.SingleTokenGenerator'>>...>
+2026-12-29 22:10:52,227 INFO vk_mealdb_bot: Обработано сообщений: 1
+2026-12-29 22:11:01,735 INFO vk_mealdb_bot: Обработано сообщений: 2
+2026-12-29 22:11:29,914 INFO vk_mealdb_bot: Обработано сообщений: 3
+2026-12-29 22:11:51,918 INFO vk_mealdb_bot: Обработано сообщений: 4
+2026-12-29 22:12:25,658 INFO vk_mealdb_bot: Обработано сообщений: 5
+2026-12-29 22:12:35,731 INFO vk_mealdb_bot: Обработано сообщений: 6
+2026-12-29 22:13:34,633 INFO vkbottle: Caught keyboard interrupt. Shutting down...
+2026-12-29 22:13:34,637 INFO vk_mealdb_bot: Бот остановлен. Обработано сообщений: 6, время работы 212.6 с

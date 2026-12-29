@@ -45,3 +45,7 @@ class MealService:
     def categories(self) -> list[dict[str, Any]]:
         """Список категорий TheMealDB."""
         return self.api.list_categories()
+
+    def lookup(self, meal_id: str) -> dict[str, Any]:
+        """Полный рецепт по идентификатору блюда."""
+        return self.api.lookup(meal_id)

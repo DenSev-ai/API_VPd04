@@ -66,8 +66,10 @@ async def play() -> int:
     await step(runner, "пишет «arrabiata»", text="arrabiata")
     await step(runner, "нажимает «🍽 По ингредиенту»", label="🍽", keyboard=menu)
     await step(runner, "пишет «chicken»", text="chicken")
+    await step(runner, "выбирает блюдо номером «3»", text="3")
     await step(runner, "нажимает «📂 Категории»", label="📂", keyboard=menu)
     await step(runner, "пишет «Seafood»", text="Seafood")
+    await step(runner, "выбирает блюдо номером «2»", text="2")
     await step(runner, "нажимает «ℹ️ Помощь»", label="ℹ️", keyboard=menu)
     await step(runner, "пишет «абракадабра»", text="абракадабра")
 

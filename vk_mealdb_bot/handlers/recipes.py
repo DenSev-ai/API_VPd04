@@ -21,6 +21,8 @@ from vk_mealdb_bot.services.formatter import (
     CATEGORY_PROMPT,
     INGREDIENT_EMPTY_TEXT,
     INGREDIENT_PROMPT,
+    PICK_INVALID,
+    PICK_PROMPT,
     SEARCH_EMPTY_TEXT,
     SEARCH_PROMPT,
     format_categories,
@@ -48,6 +50,22 @@ async def _answer_meal(message: Message, meal: dict[str, Any], uploader: Any) ->
         if index == 0 and attachment:
             kwargs["attachment"] = attachment
         await message.answer(chunk, **kwargs)
+
+
+async def _answer_list(
+    message: Message, items: list[dict[str, Any]], title: str, states: StateManager
+) -> None:
+    """Отправляет список блюд и переводит диалог в выбор по номеру."""
+    if not items:
+        await states.reset(message.peer_id)
+        await message.answer(format_meal_list(items, title), keyboard=main_menu_keyboard())
+        return
+    shown = items[:12]
+    await states.set_state(message.peer_id, BotStates.WAITING_PICK, items=shown)
+    await message.answer(
+        format_meal_list(items, title) + "\n" + PICK_PROMPT,
+        keyboard=navigation_keyboard(),
+    )
 
 
 def register_recipes_handlers(
@@ -100,34 +118,58 @@ def register_recipes_handlers(
 
     @labeler.message(state=BotStates.WAITING_INGREDIENT, func=is_plain_text)
     async def ingredient_search(message: Message) -> None:
-        await states.reset(message.peer_id)
         text = (message.text or "").strip()
         if not text:
+            await states.reset(message.peer_id)
             await message.answer(INGREDIENT_EMPTY_TEXT, keyboard=main_menu_keyboard())
             return
         try:
             items = service.by_ingredient(text)
         except (MealDBError, ValueError) as error:
+            await states.reset(message.peer_id)
             await message.answer(format_error(error), keyboard=main_menu_keyboard())
             return
-        await message.answer(
-            format_meal_list(items, "Блюда по ингредиенту"),
-            keyboard=main_menu_keyboard(),
-        )
+        await _answer_list(message, items, "Блюда по ингредиенту", states)
 
     @labeler.message(state=BotStates.WAITING_CATEGORY, func=is_plain_text)
     async def category_search(message: Message) -> None:
-        await states.reset(message.peer_id)
         text = (message.text or "").strip()
         if not text:
+            await states.reset(message.peer_id)
             await message.answer(CATEGORY_EMPTY_TEXT, keyboard=main_menu_keyboard())
             return
         try:
             items = service.by_category(text)
         except (MealDBError, ValueError) as error:
+            await states.reset(message.peer_id)
             await message.answer(format_error(error), keyboard=main_menu_keyboard())
             return
-        await message.answer(
-            format_meal_list(items, "Блюда категории"),
-            keyboard=main_menu_keyboard(),
-        )
+        await _answer_list(message, items, "Блюда категории", states)
+
+    @labeler.message(state=BotStates.WAITING_PICK, func=is_plain_text)
+    async def pick_from_list(message: Message) -> None:
+        payload = await states.get_payload(message.peer_id)
+        items = payload.get("items") or []
+        text = (message.text or "").strip()
+        if not items:
+            await states.reset(message.peer_id)
+            await message.answer(PICK_INVALID, keyboard=main_menu_keyboard())
+            return
+        if not text.isdigit():
+            await message.answer(PICK_INVALID + " " + PICK_PROMPT, keyboard=navigation_keyboard())
+            return
+        index = int(text)
+        if index < 1 or index > len(items):
+            await message.answer(
+                f"В списке {len(items)} блюд. Введите номер от 1 до {len(items)}.",
+                keyboard=navigation_keyboard(),
+            )
+            return
+        meal_id = items[index - 1].get("id")
+        await states.reset(message.peer_id)
+        try:
+            meal = service.lookup(str(meal_id))
+        except (MealDBError, ValueError) as error:
+            await message.answer(format_error(error), keyboard=main_menu_keyboard())
+            return
+        await _answer_meal(message, meal, uploader)

@@ -14,6 +14,7 @@ class BotStates(BaseStateGroup):
     WAITING_SEARCH = "awaiting_search"
     WAITING_INGREDIENT = "awaiting_ingredient"
     WAITING_CATEGORY = "awaiting_category"
+    WAITING_PICK = "awaiting_pick"
 
 
 class StateManager:
@@ -37,6 +38,11 @@ class StateManager:
         """Текущее состояние в виде строки или None."""
         peer = await self.dispenser.get(peer_id)
         return str(peer.state) if peer else None
+
+    async def get_payload(self, peer_id: int) -> dict[str, Any]:
+        """Payload активного состояния, например список блюд для выбора."""
+        peer = await self.dispenser.get(peer_id)
+        return dict(getattr(peer, "payload", {}) or {})
 
 
 class ActivityTracker:

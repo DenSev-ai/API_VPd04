@@ -5,6 +5,7 @@ MealService, форматирование, клавиатуры и настро�
 """
 from __future__ import annotations
 
+import asyncio
 import os
 
 import console
@@ -12,9 +13,11 @@ import config
 from exceptions import MealNotFoundError
 from mealdb_api import MealDBAPI
 from utils import ingredient_slug, normalize_search, split_text
+from vkbottle.dispatch.dispenser import BuiltinStateDispenser
 from vk_mealdb_bot.keyboards import main_menu_keyboard, navigation_keyboard
 from vk_mealdb_bot.services.formatter import format_categories, format_meal, format_meal_list
 from vk_mealdb_bot.services.meal_service import MealService
+from vk_mealdb_bot.services.state_manager import BotStates, StateManager
 
 SAMPLE_MEAL = {
     "idMeal": "52771",
@@ -111,6 +114,14 @@ def raises(func, exc: type[Exception]) -> bool:
     return False
 
 
+async def _pick_roundtrip() -> bool:
+    """Проверяет запись и чтение списка блюд в payload состояния."""
+    manager = StateManager(BuiltinStateDispenser())
+    await manager.set_state(1, BotStates.WAITING_PICK, items=[{"id": "52771", "name": "x"}])
+    payload = await manager.get_payload(1)
+    return (payload.get("items") or [{}])[0].get("id") == "52771"
+
+
 def main() -> int:
     """Запуск самопроверки, код возврата 0 только при всех пройденных проверках."""
     console.setup()
@@ -128,6 +139,8 @@ def main() -> int:
     c.ok("категории", len(service.categories()) == 2)
     c.ok("кухни мира", api.list_areas() == ["British", "Italian"])
     c.ok("lookup", api.lookup("52771")["category"] == "Pasta")
+    c.ok("lookup через сервис", service.lookup("52771")["name"] == "Spicy Arrabiata Penne")
+    c.ok("выбор из списка: payload", asyncio.run(_pick_roundtrip()))
     c.ok("пустое название", raises(lambda: service.by_name(""), MealNotFoundError))
     c.ok("пустой ингредиент", raises(lambda: service.by_ingredient("   "), MealNotFoundError))
 

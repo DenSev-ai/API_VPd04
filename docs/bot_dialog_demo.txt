@@ -6,39 +6,24 @@
      Случайное блюдо, поиск по названию, рецепты по ингредиенту и категории открываются кнопками ниже.
 
 Пользователь: нажимает «🎲 Случайное блюдо»
-Бот: 🍲 Kulaç Soda Bread
-     🏷 Side
+Бот: 🍲 Salmon noodle wraps
+     🏷 Seafood, Vietnamese
      🧺 Ингредиенты:
-       • Flour — 450g
-       • Greek Yogurt — 500g
-       • Salt — 1/2 tsp
-       • Baking Powder — 1 tsp
-       • Olive Oil — Splash
+       • Rice Noodles — 100g
+       • Spring Onions — 3 sliced thinly
+       • Petit Pois — 50g
+       • Chilli — 85g
+       • Coriander — 85g
+       • Lime — 85g
+       • Salmon — 300g
      👩🍳 Приготовление:
-     1
-     Prepare
-     On a large baking tray or a clean work surface, mix together the dry ingredients - flour, baking soda and salt.
-     2
-     Make a well in the middle and add the yogurt. Using your hands slowly combined the ingredients together to start to form a dough.
-     3
-     Kneed the dough on a floured surface, adding extra flour if you find the texture too sticky. The dough is ready when it is of a pizza dough texture and still very slightly sticky, this should only take a few minutes.
-     4
-     On a baking tray add a little oil and put the dough on top. Shape and flatten the dough into a circle shape ensuring the height of the dough is about 5cm.
-     5
-     Cover the dough with a little bit of olive oil, ensure it is fully covered.
-     6
-     You can bake the Kulaç as it is or you can create patterns which also helps with even cooking. The most common patterns are using the back of a fork to slightly press down to create line dents all over or spiking the dough with the fork.
-     7
-     Baking
-     Place on the bottom shelf of a pre heated oven. Bake for 40 minutes or until the dough is golden and firm to touch.
-     8
-     Cooling
-     Once removed from the oven, stand upright or place on a cooling rack to allow the Kulaç to cool.
-     9
-     Serving
-     Cut the Kulaç the way you would a cake into 8 slices. If you are serving warm you may want to snap and pull apart the bread with your hands instead.
-     🎬 Видео: https://www.youtube.com/watch?v=h05_zOhGedo
-     🔗 Источник: https://www.myalbanianfood.com/recipe/albanian-kulac-albanian-soda-bread/
+     step 1
+     Heat oven to 200C/fan 180C/gas 6. Put the noodles in a bowl and pour over enough boiling water to just cover them. Leave for 2 mins, until they are bendable, but not too soft, then drain well. Return to the bowl with the spring onions, petit pois, salt and pepper and a third of the butter. Mix well until the butter has melted.
+     
+     step 2
+     Pile the noodles and vegetables onto two large squares of baking parchment, then sit the salmon on top. Slice the remaining butter and arrange over the top of the salmon. Bring the ends of the paper over the fish, fold them together to seal, then tuck the ends of the paper underneath so there are no gaps. Put the parcels on a baking sheet and bake for 15-20 mins. Transfer to dinner plates and serve without delay.
+     🎬 Видео: https://www.youtube.com/watch?v=9j2qftITN-Y
+     🔗 Источник: https://www.bbcgoodfood.com/recipes/salmon-noodle-wraps
 
 Пользователь: нажимает «🔎 Поиск по названию»
 Бот: Название блюда сообщением, например Arrabiata.
@@ -79,6 +64,35 @@
      11. Chicken with saffron, raisins & pine nuts (Spanish)
      12. kabse (Saudi Arabian)
      …и ещё 9. Уточните запрос.
+     Ответьте номером блюда из списка, например 3.
+
+Пользователь: выбирает блюдо номером «3»
+Бот: 🍲 Chicken & mushroom Hotpot
+     🏷 Chicken, British
+     🧺 Ингредиенты:
+       • Butter — 50g
+       • Onion — 1 chopped
+       • Mushrooms — 100g
+       • Plain Flour — 40g
+       • Chicken Stock Cube — 1
+       • Nutmeg — pinch
+       • Mustard Powder — pinch
+       • Chicken — 250g
+       • Sweetcorn — 2 Handfuls
+       • Potatoes — 2 large
+       • Butter — 1 knob
+     👩🍳 Приготовление:
+     Heat oven to 200C/180C fan/gas 6. Put the butter in a medium-size saucepan and place over a medium heat. Add the onion and leave to cook for 5 mins, stirring occasionally. Add the mushrooms to the saucepan with the onions.
+     
+     Once the onion and mushrooms are almost cooked, stir in the flour – this will make a thick paste called a roux. If you are using a stock cube, crumble the cube into the roux now and stir well. Put the roux over a low heat and stir continuously for 2 mins – this will cook the flour and stop the sauce from having a floury taste.
+     
+     Take the roux off the heat. Slowly add the fresh stock, if using, or pour in 500ml water if you’ve used a stock cube, stirring all the time. Once all the liquid has been added, season with pepper, a pinch of nutmeg and mustard powder. Put the saucepan back onto a medium heat and slowly bring it to the boil, stirring all the time. Once the sauce has thickened, place on a very low heat. Add the cooked chicken and vegetables to the sauce and stir well. Grease a medium-size ovenproof pie dish with a little butter and pour in the chicken and mushroom filling.
+     
+     Carefully lay the potatoes on top of the hot-pot filling, overlapping them slightly, almost like a pie top.
+     
+     Brush the potatoes with a little melted butter and cook in the oven for about 35 mins. The hot-pot is ready once the potatoes are cooked and golden brown.
+     🎬 Видео: https://www.youtube.com/watch?v=bXKWu4GojNI
+     🔗 Источник: https://www.bbcgoodfood.com/recipes/chicken-mushroom-hot-pot
 
 Пользователь: нажимает «📂 Категории»
 Бот: 📂 Категории TheMealDB: Beef, Chicken, Dessert, Lamb, Miscellaneous, Pasta, Pork, Seafood, Side, Starter, Vegan, Vegetarian, Breakfast, Goat
@@ -99,6 +113,36 @@
      11. Camaro Grelhado Com Molho Cru (Grilled Prawns with Green Onion Sauce)
      12. Cayman-Style Lobster
      …и ещё 72. Уточните запрос.
+     Ответьте номером блюда из списка, например 3.
+
+Пользователь: выбирает блюдо номером «2»
+Бот: 🍲 Amok Trey – Cambodian Fish Curry
+     🏷 Seafood
+     🧺 Ингредиенты:
+       • Fish fillet — 1 lb
+       • Coconut Milk — 1 Can
+       • Red Curry Paste — 2 tablespoons
+       • Fish Sauce — 1 tablespoon
+       • Brown Sugar — 1 tsp
+       • Chicken Stock — 1 cup
+       • Egg — 1
+       • Kaffir Lime Leaves — 2
+       • Vegetable Oil — 1 tablespoon
+       • Banana Leaves — Handful
+       • Cilantro — Garnish
+       • Lime — Garnish
+     👩🍳 Приготовление:
+     1. In a medium bowl, combine the coconut milk, red curry paste, fish sauce, palm sugar, and broth, whisking until smooth—this ensures no lumps in the sauce.
+     2. Heat the vegetable oil in a large skillet over medium heat (about 350°F) for 30 seconds until shimmering.
+     3. Pour the coconut milk mixture into the skillet and bring it to a gentle simmer, stirring occasionally, which should take about 3-4 minutes.
+     4. Add the fish cubes and kaffir lime leaves to the skillet, submerging them fully in the sauce.
+     5. Reduce the heat to low, cover the skillet, and let it cook for 10 minutes until the fish is opaque and flakes easily with a fork—avoid overcooking to keep it tender.
+     6. Stir in the beaten egg slowly, cooking for 2 more minutes until the sauce thickens slightly, which adds a rich, custard-like texture.
+     7. While the curry simmers, prepare the banana leaves by briefly passing them over a gas flame for 10 seconds to make them pliable, or use parchment paper as a handy alternative.
+     8. Spoon the curry into the center of each banana leaf square, folding the edges to form a tight packet to trap steam.
+     9. Place the packets in a steamer basket over boiling water and steam for 10 minutes until heated through and fragrant.
+     10. Carefully unwrap the packets and garnish with fresh cilantro and lime wedges before serving
+     🔗 Источник: https://recipes-for-life.com/cambodian-recipes/
 
 Пользователь: нажимает «ℹ️ Помощь»
 Бот: ℹ️ Помощь
